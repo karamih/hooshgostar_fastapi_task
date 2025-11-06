@@ -19,17 +19,6 @@ app = FastAPI(lifespan=lifespan)
 app.include_router(observations.router, prefix="/api/v1")
 
 
-# @app.on_event("startup")
-# async def on_startup():
-#     await connect_to_db()
-#     await run_migrations()
-#
-#
-# @app.on_event("shutdown")
-# async def on_shutdown():
-#     await close_db_connection()
-
-
 @app.get("/")
 async def root():
     return {"App is running"}
