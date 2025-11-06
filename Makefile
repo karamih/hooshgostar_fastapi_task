@@ -28,4 +28,4 @@ bash:
 	docker exec -it $(CONTAINER_NAME) bash
 
 tests:
-	docker compose exec $(CONTAINER_NAME) pytest -v
+	docker compose exec api pytest -v
